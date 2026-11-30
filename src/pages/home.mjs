@@ -325,6 +325,6 @@ export function renderHome() {
     title: 'Anthem Epoxy Flooring | Garage, Patio & Interior Coatings, AZ',
     description: 'Epoxy, flake, metallic and polyaspartic floor coatings for Anthem, AZ garages, patios, interiors and businesses. Post-tension-safe prep and UV-stable finishes.',
     path: '/',
-    schema: [businessSchema(), faqSchema(faqs), { '@context': 'https://schema.org', '@type': 'WebSite', name: site.name, url: `${site.domain}/` }],
+    schema: [businessSchema(), faqSchema(faqs), { '@context': 'https://schema.org', '@type': 'WebSite', '@id': `${site.domain}/#website`, url: `${site.domain}/`, name: site.name, alternateName: 'Epoxy Flooring Anthem AZ' }],
   }) + header('home', true) + body + footer();
 }
