@@ -103,7 +103,7 @@ export function header(active = '', overlay = false) {
 }
 
 export function footer() {
-  const map = `https://www.google.com/maps?q=${encodeURIComponent(site.mapQuery)}&z=14&output=embed`;
+  const map = 'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1696474.4716167212!2d-114.55375544374999!3d33.8528925!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x21021fd5d3cc0581%3A0xb6e8de409fd3cffb!2sAnthem%20Epoxy%20Flooring!5e0!3m2!1sen!2sus!4v1797307589106!5m2!1sen!2sus';
   const y = new Date().getFullYear();
   return `<footer class="ftr">
   <div class="wrap ftr__top">
@@ -117,7 +117,7 @@ export function footer() {
     <nav class="ftr__col" aria-label="Services"><h2>Coatings</h2><ul>${services.map((s) => `<li><a href="/${s.slug}/">${s.name}</a></li>`).join('')}</ul></nav>
     <nav class="ftr__col" aria-label="Company"><h2>Company</h2><ul><li><a href="/about-us/">About Us</a></li><li><a href="/service-areas/">Service Areas</a></li><li><a href="/contact-us/">Contact</a></li><li><a href="/privacy-policy/">Privacy Policy</a></li></ul><h2 class="ftr__h2b">Areas</h2><p class="ftr__areas">${areas.map((a) => a.name).join(' / ')}</p></nav>
   </div>
-  <div class="wrap ftr__map"><iframe title="Map of Anthem, Arizona" src="${map}" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe><span class="ftr__pin">${esc(site.address.street)}, ${site.address.city}, ${site.address.state}</span></div>
+  <div class="wrap ftr__map"><iframe title="Map of Anthem, Arizona" src="${map}" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe><span class="ftr__pin">${esc(site.address.street)}, ${site.address.city}, ${site.address.state}</span></div>
   <div class="wrap ftr__base"><p>© ${y} ${esc(site.name)}</p><p><a href="/privacy-policy/">Privacy</a> · <a href="/sitemap.xml">Sitemap</a></p></div>
 </footer>
 <script src="/assets/js/anthem.js?v=1" defer></script>
